@@ -15,7 +15,7 @@ and tell me the expected weather during my stay.
 """)
 
 with st.form("query_form"):
-    user_query = st.text_area("Your medical question:", height=60)
+    user_query = st.text_area("Your query:", height=60)
     submitted = st.form_submit_button("Ask Agent")
 
 if submitted and user_query.strip():
